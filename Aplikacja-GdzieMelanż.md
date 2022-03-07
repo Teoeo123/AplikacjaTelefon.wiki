@@ -16,5 +16,6 @@ Aplikacja będzie witała nas ekranem logowania bądź rejestracji. Każde nowo 
 <p>Jeżeli organizator zaakceptuje naszą prośbę o dołączenie możemy przejść do zakładki MAPA, gdzie ujrzymy pineskę tej imprezy (dokładna lokalizacja za pomocą Google Maps) gdy ją klikniemy zostaniemy przekierowani do Google Maps, gdzie automatycznie zostanie wprowadzona trasa.</p>
 <p> 
 
-## Link do makiety aplikacji w Figmie: https://www.figma.com/proto/rvhJwn3gUSkxdLAfNOSaG0/Aplikacja?node-id=10%3A172&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A3
+## Link do makiety aplikacji w Figmie: 
+https://www.figma.com/proto/rvhJwn3gUSkxdLAfNOSaG0/Aplikacja?node-id=10%3A172&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A3
 
