@@ -8,7 +8,7 @@ Aplikacja służąca do wyszukiwania wydarzeń w pobliżu, poznawania nowych lud
 ## Użyte technologie:
  Android Studio, Kotlin, Firebase.
 ## Opis funkcjonalności:
-Aplikacja będzie witała nas ekranem logowania bądź rejestracji. Każde nowo utworzone konto będzie przechowywane w bazie danych Firebase, hasła będą hashowane co zapewni użytkownikowi podstawowe bezpieczeństwo użytkowania.
+Aplikacja będzie witała nas ekranem logowania bądź rejestracji. Każde nowo utworzone konto będzie przechowywane w bazie danych Firebase, hasła będą hashowane co zapewni użytkownikowi podstawowe bezpieczeństwo.
 <p> Po zalogowaniu będziemy ujrzymy listę dostępnych wydarzeń, ilość wydarzeń będzie zależeć od promienia, w którym chcemy szukać, daty oraz rodzaju. Po wybraniu interesującego nas wydarzenia zobaczymy krótki opis całego wydarzenia. Wtedy będziemy mogli wyrazić chęć wzięcia udziału w danym przedsięwzięciu. Jeżeli organizator zaakceptuje naszą prośbę dostajemy informacje z dokładnym adresem wydarzenia i zostaniemy dodani do czatu grupowego. </p>
 <p>Czat grupowy będzie pozwalał nam na dzielenie się informacjami, zdjęciami i nagraniami pomiędzy uczestnikami wydarzenia. Będziemy również mogli przeglądać profile użytkowników z grupy oraz ocenić imprezę i wystawić opinię pod profilami uczestników. </p>
 <p>Każdy uczestnik będzie miał swój własny profil, który będzie musiał utworzyć podczas zakładania konta i edytować w każdym momencie. Profil będzie zawierał takie dane jak: Imię, Nazwisko, biogram, wiek, płeć, zdjęcie profilowe oraz opcjonalnie kontakt(social media)</p>
