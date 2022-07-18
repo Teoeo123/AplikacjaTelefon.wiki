@@ -1,6 +1,6 @@
 # Gdzie Melanż?
 ## Skład grupy:
-Michał Teodorczyk, Adam Michoń, Jakub Wójcik.
+Michał Teodorczyk - back-end, Adam Michoń - front-end, Jakub Wójcik.
 ## Temat aplikacji: 
 Aplikacja służąca do wyszukiwania wydarzeń w pobliżu, poznawania nowych ludzi, miejsc oraz czatowania.
 ## Rodzaj aplikacji:
